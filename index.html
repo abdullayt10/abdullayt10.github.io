@@ -222,6 +222,12 @@
       transform: rotate(360deg) scale(1.15);
     }
 
+    .projects-section {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
     .project {
       padding: 1.6rem;
       position: relative;
@@ -282,7 +288,7 @@
 
     header.reveal   { animation-delay: .1s; }
     .skills.reveal  { animation-delay: .3s; }
-    .project.reveal { animation-delay: .5s; }
+    .projects-section.reveal { animation-delay: .5s; }
     .skill.reveal:nth-child(1) { animation-delay: .35s; }
     .skill.reveal:nth-child(2) { animation-delay: .4s; }
     .skill.reveal:nth-child(3) { animation-delay: .45s; }
@@ -358,12 +364,24 @@
       </div>
     </section>
 
-    <section class="project reveal">
-      <h2>Play My Snake Game</h2>
-      <p>I recently built a fully playable Snake game using JavaScript and HTML5 Canvas. It features mobile touch controls, dynamic scoring, and a smooth gaming loop. You can play it right now in your browser!</p>
-      <a href="https://abdullayt10.github.io/snakewebgame.github.io/" target="_blank">Play Snake Game &rarr;</a>
-      <br>
-      <a href="https://github.com/abdullayt10" target="_blank">Explore my work on GitHub &rarr;</a>
+    <section class="projects-section reveal">
+      <div class="project">
+        <h2>Play My Snake Game</h2>
+        <p>I recently built a fully playable Snake game using JavaScript and HTML5 Canvas. It features mobile touch controls, dynamic scoring, and a smooth gaming loop. You can play it right now in your browser!</p>
+        <a href="https://abdullayt10.github.io/snakewebgame.github.io/" target="_blank">Play Snake Game &rarr;</a>
+      </div>
+
+      <div class="project">
+        <h2>Learn C++ Course</h2>
+        <p>An interactive, bilingual (Kurdish/English) web course for learning C++ from scratch to advanced levels. It includes 31 detailed lessons, syntax-highlighted code, and a keyword reference.</p>
+        <a href="https://abdullayt10.github.io/learn-cpp.github.io/" target="_blank">Start Learning C++ &rarr;</a>
+      </div>
+
+      <div class="project">
+        <h2>Explore More</h2>
+        <p>Check out my GitHub profile to see more of my work, including C++ projects, Python scripts, and security tools.</p>
+        <a href="https://github.com/abdullayt10" target="_blank">Explore my work on GitHub &rarr;</a>
+      </div>
     </section>
   </div>
 </body>
